@@ -90,11 +90,11 @@
       },
       "interactiveStreaming": {
         "title": "Interactive Streaming",
-        "description": "Um catálogo de filmes estilo streaming que você navega com as mãos na frente da webcam: aponte para mover o cursor, segure para abrir, feche a mão para rolar as fileiras e use gestos como 👍 ou 🤘 para curtir ou salvar na sua lista. Usa meu motion-engine-sdk, dados do TMDB, contas de usuário com Postgres e um Lab para inspecionar o motor ao vivo."
+        "description": "Um app de exemplo para mostrar o que dá para construir com o motion-engine-sdk, o motor que nasceu no Motion Puppet e que publiquei para usar em qualquer projeto. Aqui ele move um catálogo de filmes estilo streaming que você navega só com as mãos: os gestos reconhecidos pelas redes neurais do SDK viram ações do app. Aponte para mover o cursor, segure para abrir, feche a mão para rolar as fileiras e use 👍 ou 🤘 para curtir ou salvar na sua lista. Inclui dados do TMDB, contas com Postgres e um Lab que mostra o motor por dentro."
       },
       "motionPuppet": {
         "title": "Motion Puppet",
-        "description": "Um boneco 3D que copia em tempo real os movimentos do seu corpo, mãos e dedos pela webcam, enquanto dois modelos de machine learning próprios reconhecem ações do corpo e gestos de mão. Tudo roda no navegador: o vídeo nunca sai do seu computador. O motor está disponível como SDK em TypeScript para usar em qualquer projeto web."
+        "description": "Um projeto de deep learning em visão computacional: treinei em PyTorch duas redes neurais próprias que entendem o que você faz na frente da webcam. Uma LSTM de duas camadas classifica 17 ações do corpo a partir de 2 segundos de movimento do esqueleto (NTU RGB+D, 88% de acurácia na validação) e uma rede MLP reconhece 17 gestos de mão (HaGRID + dados próprios, F1 macro de 99,5%). Exportadas para ONNX, rodam em tempo real dentro do navegador enquanto um boneco 3D replica seus movimentos. É a base do meu motion-engine-sdk."
       },
       "scoutUsMarketing": {
         "title": "ScoutUs College Marketing Site",

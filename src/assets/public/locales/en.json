@@ -90,11 +90,11 @@
       },
       "interactiveStreaming": {
         "title": "Interactive Streaming",
-        "description": "A streaming-style movie catalog you browse with your hands in front of the webcam: point to move the cursor, hold to open, close your hand to scroll the rows, and use gestures like 👍 or 🤘 to like a movie or save it to your list. Built on my motion-engine-sdk, with TMDB data, user accounts on Postgres and a Lab to inspect the engine live."
+        "description": "An example app showing what you can build with motion-engine-sdk, the engine that started in Motion Puppet and that I published for use in any project. Here it powers a streaming-style movie catalog you browse with your hands only: the gestures recognized by the SDK's neural networks become app actions. Point to move the cursor, hold to open, close your hand to scroll the rows, and 👍 or 🤘 to like a movie or save it to your list. Includes TMDB data, Postgres accounts and a Lab that shows the engine from the inside."
       },
       "motionPuppet": {
         "title": "Motion Puppet",
-        "description": "A 3D puppet that mirrors your body, hand and finger movements in real time through the webcam, while two of my own machine learning models recognize body actions and hand gestures. Everything runs in the browser: the video never leaves your computer. The engine is available as a TypeScript SDK to use in any web project."
+        "description": "A deep learning project in computer vision: I trained two neural networks of my own in PyTorch that understand what you do in front of the webcam. A two-layer LSTM classifies 17 body actions from 2 seconds of skeleton motion (NTU RGB+D, 88% validation accuracy) and an MLP recognizes 17 hand gestures (HaGRID + my own data, 99.5% macro F1). Exported to ONNX, they run in real time inside the browser while a 3D puppet mirrors your movements. It is the foundation of my motion-engine-sdk."
       },
       "scoutUsMarketing": {
         "title": "ScoutUs College Marketing Site",

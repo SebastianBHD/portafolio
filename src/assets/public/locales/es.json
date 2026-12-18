@@ -90,11 +90,11 @@
       },
       "interactiveStreaming": {
         "title": "Interactive Streaming",
-        "description": "Un catálogo de películas tipo streaming que se navega con las manos frente a la webcam: apuntás para mover el cursor, mantenés para abrir, cerrás la mano para desplazar las filas y usás gestos como 👍 o 🤘 para dar like o guardar en tu lista. Usa mi motion-engine-sdk, datos de TMDB, cuentas de usuario con Postgres y un Lab para inspeccionar el motor en vivo."
+        "description": "Una app de ejemplo para mostrar qué se puede construir con el motion-engine-sdk, el motor que nació en Motion Puppet y que publiqué para usar en cualquier proyecto. En este caso, un catálogo de películas tipo streaming que se navega solo con las manos: los gestos que reconocen las redes neuronales del SDK se convierten en acciones de la app. Apuntar mueve el cursor, mantener abre, cerrar la mano desplaza las filas y 👍 o 🤘 dan like o guardan en tu lista. Incluye datos de TMDB, cuentas con Postgres y un Lab que muestra el motor por dentro."
       },
       "motionPuppet": {
         "title": "Motion Puppet",
-        "description": "Una marioneta 3D que copia en tiempo real los movimientos de tu cuerpo, manos y dedos a través de la webcam, mientras dos modelos de machine learning propios reconocen acciones del cuerpo y gestos de mano. Todo corre en el navegador: el video nunca sale de tu computadora. El motor está disponible como SDK de TypeScript para usar en cualquier proyecto web."
+        "description": "Proyecto de deep learning aplicado a visión por computadora: entrené en PyTorch dos redes neuronales propias que entienden lo que hacés frente a la webcam. Una LSTM de dos capas clasifica 17 acciones del cuerpo a partir de 2 segundos de movimiento del esqueleto (NTU RGB+D, 88% de accuracy en validación) y una red MLP reconoce 17 gestos de mano (HaGRID + datos propios, F1 macro de 99,5%). Exportadas a ONNX, corren en tiempo real dentro del navegador mientras una marioneta 3D replica tus movimientos. Es la base de mi motion-engine-sdk."
       },
       "scoutUsMarketing": {
         "title": "ScoutUs College Marketing Site",
