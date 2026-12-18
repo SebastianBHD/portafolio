@@ -1,17 +1,23 @@
 import { useState, useRef, useEffect, useMemo } from "react";
 import { Button } from "./ui/button";
 import { useTranslation } from "../hooks/useTranslation";
+import LivePreview from "./live-preview";
 
 function ProjectCard({
-  img = "/images/projectphoto.jpg",
+  img,
   desc = "Coming Soon",
   link = "https://www.youtube.com/watch?v=mCdA4bJAGGk",
   projectTitle = "",
+  live = false,
+  previewUrl,
+  liveOrigins,
 }) {
   const { t } = useTranslation();
   const [isHovered, setIsHovered] = useState(false);
   const [primaryColorRgb, setPrimaryColorRgb] = useState("159, 134, 192");
   const cardRef = useRef(null);
+  const showLive =
+    live && (!liveOrigins || liveOrigins.includes(window.location.origin));
 
   useEffect(() => {
     const getPrimaryColorRgb = () => {
@@ -85,11 +91,15 @@ function ProjectCard({
       onMouseLeave={() => setIsHovered(false)}
     >
       <div className="relative z-10 overflow-hidden rounded-t-2xl">
-        <img
-          className="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
-          src={img}
-          alt={projectTitle}
-        />
+        {showLive ? (
+          <LivePreview url={previewUrl ?? link} title={projectTitle} fallbackImg={img} />
+        ) : (
+          <img
+            className="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
+            src={img}
+            alt={projectTitle}
+          />
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-quinary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
       </div>
 

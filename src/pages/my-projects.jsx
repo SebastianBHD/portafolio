@@ -1,13 +1,11 @@
+import { projects } from '../data/projects';
 import ProjectCard from '../components/project-card';
 import { useTranslation } from '../hooks/useTranslation';
 
+const PROJECTS = projects;
+
 function MyProjects() {
     const { t } = useTranslation();
-    const desc1 = t('myProjects.projects.scoutUsMarketing.description');
-    const desc2 = t('myProjects.projects.scoutUsApp.description');
-    const desc3 = t('myProjects.projects.oneplify.description');
-    const desc4 = t('myProjects.projects.coffeePage.description');
-    const desc5 = t('myProjects.projects.quePinta.description');
     return (
         <>
             <div className="container mx-auto w-screen p-4">
@@ -21,21 +19,19 @@ function MyProjects() {
                     </div>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 gap-y-24 xl:p-20 p-10 px-5 justify-items-center items-start animate-ascend">
-                    <div className='w-full'>
-                        <ProjectCard img="/images/ScoutUsCollege.png" desc={desc1} link="https://scoutuscollege.com/" projectTitle={t('myProjects.projects.scoutUsMarketing.title')} />
-                    </div>
-                    <div className='w-full'>
-                        <ProjectCard img="/images/ScoutUsCollegeApp.png" desc={desc2} link="https://scoutuscollege.com/colleges" projectTitle={t('myProjects.projects.scoutUsApp.title')} />
-                    </div>
-                    <div className='w-full'>
-                        <ProjectCard img="/images/Oneplify.png" desc={desc3} link="https://www.oneplify.com/" projectTitle={t('myProjects.projects.oneplify.title')} />
-                    </div>
-                    <div className='w-full'>
-                        <ProjectCard img="/images/CoffeePage.png" desc={desc4} link="https://sebastianbhd.github.io/coffeepage/" projectTitle={t('myProjects.projects.coffeePage.title')} />
-                    </div>
-                    <div className='w-full'>
-                        <ProjectCard img="/images/QuePinta.png" desc={desc5} link="http://webir-peliculas.vercel.app" projectTitle={t('myProjects.projects.quePinta.title')} />
-                    </div>
+                    {PROJECTS.map((p) => (
+                        <div className='w-full' key={p.key}>
+                            <ProjectCard
+                                img={p.img}
+                                live={p.live}
+                                previewUrl={p.previewUrl}
+                                liveOrigins={p.liveOrigins}
+                                link={p.link}
+                                desc={t(`myProjects.projects.${p.key}.description`)}
+                                projectTitle={t(`myProjects.projects.${p.key}.title`)}
+                            />
+                        </div>
+                    ))}
                 </div>
             </div>
         </>

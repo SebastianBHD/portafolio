@@ -80,6 +80,18 @@
     "viewAll": "View All Projects",
     "viewProject": "View Project",
     "projects": {
+      "nexatrix": {
+        "title": "Nexatrix",
+        "description": "A social network for gamers (in beta). Posts live inside each game's community, so your feed is shaped by the games you follow instead of an opaque algorithm. It includes a catalog of 500K+ games, profiles with verified roles (developers, pro players, content creators, speedrunners), custom post types and a moderation panel."
+      },
+      "yummy": {
+        "title": "Yummy!",
+        "description": "Ordering site for a homemade sweets and pasta business in Montevideo. Product catalog, made-to-order requests with order tracking, map-based delivery pricing and an admin panel to manage orders, payments and the catalog. Built with Next.js, Supabase and Drizzle."
+      },
+      "motionPuppet": {
+        "title": "Motion Puppet",
+        "description": "A 3D puppet that mirrors your body, hand and finger movements in real time through the webcam, while two of my own machine learning models recognize body actions and hand gestures. Everything runs in the browser: the video never leaves your computer. The engine is available as a TypeScript SDK to use in any web project."
+      },
       "scoutUsMarketing": {
         "title": "ScoutUs College Marketing Site",
         "description": "ScoutUs College's marketing site showcases and explains the platform's core sections and features. It presents recruiting tools, college search, NIL opportunities, AI performance reports, funding options, and pricing plans, guiding users to understand the product and sign up."
@@ -159,4 +171,3 @@
     "pt": "Português"
   }
 }
-

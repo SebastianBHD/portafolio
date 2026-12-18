@@ -1,13 +1,13 @@
+import { projects } from '../data/projects';
 import ProjectCard from './project-card';
 import { Button } from './ui/button'
 import { NavLink } from 'react-router-dom';
 import { useTranslation } from '../hooks/useTranslation';
 
+const PROJECTS = projects.filter((p) => p.featured);
+
 function MyProjects() {
     const { t } = useTranslation();
-    const desc1 = t('myProjects.projects.scoutUsMarketing.description');
-    const desc2 = t('myProjects.projects.scoutUsApp.description');
-    const desc3 = t('myProjects.projects.oneplify.description');
     return (
         <>
             <div className='flex-col p-10 px-5 lg:p-16 justify-between gap-10'>
@@ -24,15 +24,19 @@ function MyProjects() {
                     </p>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 gap-y-24 xl:p-20 p-10 px-5 justify-items-center items-start">
-                    <div className='w-full'>
-                        <ProjectCard img="/images/ScoutUsCollege.png" desc={desc1} link="https://scoutuscollege.com/" projectTitle={t('myProjects.projects.scoutUsMarketing.title')}/>
-                    </div>
-                    <div className='w-full'>
-                        <ProjectCard img="/images/ScoutUsCollegeApp.png" desc={desc2} link="https://scoutuscollege.com/colleges" projectTitle={t('myProjects.projects.scoutUsApp.title')}/>
-                    </div>
-                    <div className='w-full'>
-                        <ProjectCard img="/images/Oneplify.png" desc={desc3} link="https://www.oneplify.com/" projectTitle={t('myProjects.projects.oneplify.title')}/>
-                    </div>
+                    {PROJECTS.map((p) => (
+                        <div className='w-full' key={p.key}>
+                            <ProjectCard
+                                img={p.img}
+                                live={p.live}
+                                previewUrl={p.previewUrl}
+                                liveOrigins={p.liveOrigins}
+                                link={p.link}
+                                desc={t(`myProjects.projects.${p.key}.description`)}
+                                projectTitle={t(`myProjects.projects.${p.key}.title`)}
+                            />
+                        </div>
+                    ))}
                 </div>
                 <div className='flex justify-center'>
                     <NavLink to='/my-projects' className='text-primary hover:text-primary underline'>
