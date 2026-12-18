@@ -88,6 +88,10 @@
         "title": "Yummy!",
         "description": "Site de pedidos para um negócio de doces e massas caseiras em Montevidéu. Catálogo de produtos, encomendas com acompanhamento do pedido, cálculo de entrega com mapa e um painel administrativo para gerenciar pedidos, pagamentos e catálogo. Feito com Next.js, Supabase e Drizzle."
       },
+      "interactiveStreaming": {
+        "title": "Interactive Streaming",
+        "description": "Um catálogo de filmes estilo streaming que você navega com as mãos na frente da webcam: aponte para mover o cursor, segure para abrir, feche a mão para rolar as fileiras e use gestos como 👍 ou 🤘 para curtir ou salvar na sua lista. Usa meu motion-engine-sdk, dados do TMDB, contas de usuário com Postgres e um Lab para inspecionar o motor ao vivo."
+      },
       "motionPuppet": {
         "title": "Motion Puppet",
         "description": "Um boneco 3D que copia em tempo real os movimentos do seu corpo, mãos e dedos pela webcam, enquanto dois modelos de machine learning próprios reconhecem ações do corpo e gestos de mão. Tudo roda no navegador: o vídeo nunca sai do seu computador. O motor está disponível como SDK em TypeScript para usar em qualquer projeto web."

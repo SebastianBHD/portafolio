@@ -30,6 +30,13 @@ export const projects = [
     featured: true,
   },
   {
+    key: "interactiveStreaming",
+    link: "https://interactive-streaming-green.vercel.app/",
+    img: null,
+    // The camera can't start inside the preview iframe: it shows the catalog.
+    live: true,
+  },
+  {
     key: "motionPuppet",
     link: "https://motion-puppet.vercel.app/",
     img: null,
