@@ -23,9 +23,9 @@ function MyProjects() {
                         <i>{t('myProjects.subtitle')}</i>
                     </p>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 gap-y-24 xl:p-20 p-10 px-5 justify-items-center items-start">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 gap-y-24 xl:p-20 p-10 px-5 justify-items-center items-stretch">
                     {PROJECTS.map((p) => (
-                        <div className='w-full' key={p.key}>
+                        <div className='w-full h-full' key={p.key}>
                             <ProjectCard
                                 img={p.img}
                                 live={p.live}

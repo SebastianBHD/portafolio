@@ -82,7 +82,7 @@
     "projects": {
       "nexatrix": {
         "title": "Nexatrix",
-        "description": "A social network for gamers (in beta). Posts live inside each game's community, so your feed is shaped by the games you follow instead of an opaque algorithm. It includes a catalog of 500K+ games, profiles with verified roles (developers, pro players, content creators, speedrunners), custom post types and a moderation panel."
+        "description": "A social network for gamers (in beta) where posts live inside each game's community: your feed is shaped by the games you follow, not an algorithm. It includes a catalog of 500K+ games, profiles with verified roles, custom post types and a moderation panel."
       },
       "yummy": {
         "title": "Yummy!",
@@ -90,11 +90,11 @@
       },
       "interactiveStreaming": {
         "title": "Interactive Streaming",
-        "description": "An example app showing what you can build with motion-engine-sdk, the engine that started in Motion Puppet and that I published for use in any project. Here it powers a streaming-style movie catalog you browse with your hands only: the gestures recognized by the SDK's neural networks become app actions. Point to move the cursor, hold to open, close your hand to scroll the rows, and 👍 or 🤘 to like a movie or save it to your list. Includes TMDB data, Postgres accounts and a Lab that shows the engine from the inside."
+        "description": "An example app showing how to use my motion-engine-sdk, the published engine behind Motion Puppet, to build something else: a streaming-style movie catalog you browse with your hands. Gestures recognized by its neural networks become actions: point, open, scroll rows, like or save. With TMDB, Postgres and a Lab for the engine."
       },
       "motionPuppet": {
         "title": "Motion Puppet",
-        "description": "A deep learning project in computer vision: I trained two neural networks of my own in PyTorch that understand what you do in front of the webcam. A two-layer LSTM classifies 17 body actions from 2 seconds of skeleton motion (NTU RGB+D, 88% validation accuracy) and an MLP recognizes 17 hand gestures (HaGRID + my own data, 99.5% macro F1). Exported to ONNX, they run in real time inside the browser while a 3D puppet mirrors your movements. It is the foundation of my motion-engine-sdk."
+        "description": "Deep learning for computer vision: I trained two neural networks of my own in PyTorch. An LSTM recognizes 17 body actions from the skeleton (88% validation accuracy) and an MLP, 17 hand gestures (99.5% F1). They run in real time in the browser via ONNX and drive a 3D puppet. It is the foundation of my motion-engine-sdk."
       },
       "scoutUsMarketing": {
         "title": "ScoutUs College Marketing Site",

@@ -103,7 +103,7 @@ function ProjectCard({
         <div className="absolute inset-0 bg-gradient-to-t from-quinary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
       </div>
 
-      <div className="relative z-10 flex flex-col justify-between min-h-[450px] w-full p-6 gap-y-4 bg-quinary rounded-b-2xl overflow-hidden">
+      <div className="relative z-10 flex flex-1 flex-col justify-between min-h-[450px] w-full p-6 gap-y-4 bg-quinary rounded-b-2xl overflow-hidden">
         <div className="relative z-10 flex flex-col gap-y-3">
           <h3 className="text-2xl font-bold text-tertiary group-hover:text-primary transition-colors duration-300 cursor-default">
             {projectTitle}

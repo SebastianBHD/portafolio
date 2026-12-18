@@ -18,9 +18,9 @@ function MyProjects() {
                         <div className="flex-grow h-px bg-gradient-to-l from-transparent via-tertiary/50 to-transparent" />
                     </div>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 gap-y-24 xl:p-20 p-10 px-5 justify-items-center items-start animate-ascend">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 gap-y-24 xl:p-20 p-10 px-5 justify-items-center items-stretch animate-ascend">
                     {PROJECTS.map((p) => (
-                        <div className='w-full' key={p.key}>
+                        <div className='w-full h-full' key={p.key}>
                             <ProjectCard
                                 img={p.img}
                                 live={p.live}

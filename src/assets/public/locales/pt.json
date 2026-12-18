@@ -82,7 +82,7 @@
     "projects": {
       "nexatrix": {
         "title": "Nexatrix",
-        "description": "Uma rede social para gamers (em beta). Os posts vivem dentro das comunidades de cada jogo, então seu feed é moldado pelos jogos que você segue e não por um algoritmo opaco. Inclui um catálogo com mais de 500 mil jogos, perfis com funções verificadas (desenvolvedores, jogadores profissionais, criadores de conteúdo, speedrunners), tipos de post personalizados e painel de moderação."
+        "description": "Uma rede social para gamers (em beta) onde os posts vivem na comunidade de cada jogo: seu feed é moldado pelos jogos que você segue, não por um algoritmo. Inclui um catálogo com mais de 500 mil jogos, perfis com funções verificadas, tipos de post personalizados e painel de moderação."
       },
       "yummy": {
         "title": "Yummy!",
@@ -90,11 +90,11 @@
       },
       "interactiveStreaming": {
         "title": "Interactive Streaming",
-        "description": "Um app de exemplo para mostrar o que dá para construir com o motion-engine-sdk, o motor que nasceu no Motion Puppet e que publiquei para usar em qualquer projeto. Aqui ele move um catálogo de filmes estilo streaming que você navega só com as mãos: os gestos reconhecidos pelas redes neurais do SDK viram ações do app. Aponte para mover o cursor, segure para abrir, feche a mão para rolar as fileiras e use 👍 ou 🤘 para curtir ou salvar na sua lista. Inclui dados do TMDB, contas com Postgres e um Lab que mostra o motor por dentro."
+        "description": "App de exemplo que mostra como usar meu motion-engine-sdk, o motor publicado do Motion Puppet, para construir outra coisa: um catálogo de filmes estilo streaming que você navega com as mãos. Os gestos reconhecidos pelas suas redes neurais viram ações: apontar, abrir, rolar fileiras, curtir ou salvar. Com TMDB, Postgres e um Lab do motor."
       },
       "motionPuppet": {
         "title": "Motion Puppet",
-        "description": "Um projeto de deep learning em visão computacional: treinei em PyTorch duas redes neurais próprias que entendem o que você faz na frente da webcam. Uma LSTM de duas camadas classifica 17 ações do corpo a partir de 2 segundos de movimento do esqueleto (NTU RGB+D, 88% de acurácia na validação) e uma rede MLP reconhece 17 gestos de mão (HaGRID + dados próprios, F1 macro de 99,5%). Exportadas para ONNX, rodam em tempo real dentro do navegador enquanto um boneco 3D replica seus movimentos. É a base do meu motion-engine-sdk."
+        "description": "Deep learning em visão computacional: treinei em PyTorch duas redes neurais próprias. Uma LSTM reconhece 17 ações do corpo a partir do esqueleto (88% de acurácia na validação) e um MLP, 17 gestos de mão (F1 de 99,5%). Rodam em tempo real no navegador via ONNX e movem um boneco 3D. É a base do meu motion-engine-sdk."
       },
       "scoutUsMarketing": {
         "title": "ScoutUs College Marketing Site",
