@@ -20,10 +20,13 @@ export const projects = [
     key: "yummy",
     link: "https://www.yummyuy.com/",
     img: "/images/Yummy.png",
-    // yummyuy.com only allows framing from itself and sebastianbhd.github.io
+    // yummyuy.com only allows framing from itself and these portfolio origins
     // (CSP frame-ancestors). Anywhere else (e.g. localhost) show `img` instead.
     live: true,
-    liveOrigins: ["https://sebastianbhd.github.io"],
+    liveOrigins: [
+      "https://sebastianbhd.github.io",
+      "https://sebastian-britos-portfolio.vercel.app",
+    ],
     featured: true,
   },
   {
