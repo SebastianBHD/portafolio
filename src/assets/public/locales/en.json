@@ -19,7 +19,7 @@
   },
   "aboutMe": {
     "title": "About Me",
-    "description": "My name is {name}, I'm 22 years old. I'm an advanced Uruguayan student of {degree} at the University of the Republic. I have been a student for 5 years and I have more than {credits} and more than {subjects} approved. I'm currently working as a Full Stack Developer at Sloane Infotech, a remote position for the United States.",
+    "description": "My name is {name}, I'm 22 years old. I'm an advanced Uruguayan student of {degree} at the University of the Republic. I have been a student for 5 years and I have more than {credits} and more than {subjects} approved. I'm currently working as a Full Stack Developer at ScoutUs College, a remote position for the United States.",
     "journeyTitle": "My Journey"
   },
   "timeline": {
@@ -55,14 +55,14 @@
     },
     "workStarted": {
       "title": "Full Stack Developer",
-      "subtitle": "Sloane Infotech - Remote (USA)",
+      "subtitle": "ScoutUs College - Remote (USA)",
       "description": "I started working as a Full Stack Developer in a remote position for the United States"
     }
   },
   "flipCard": {
     "workExperience": {
       "title": "Work Experience",
-      "content": "Currently working as Full Stack Developer at Sloane Infotech since February 2024. Remote position for the United States."
+      "content": "Currently working as Full Stack Developer at ScoutUs College since February 2024. Remote position for the United States."
     },
     "engineeringDegree": {
       "title": "Engineering Degree",

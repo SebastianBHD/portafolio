@@ -19,7 +19,7 @@
   },
   "aboutMe": {
     "title": "Sobre Mim",
-    "description": "Meu nome é {name}, tenho 22 anos. Sou um estudante avançado uruguaio de {degree} na Universidade da República. Tenho sido estudante por 5 anos e tenho mais de {credits} e mais de {subjects} aprovadas. Atualmente trabalho como Desenvolvedor Full Stack na Sloane Infotech, uma posição remota para os Estados Unidos.",
+    "description": "Meu nome é {name}, tenho 22 anos. Sou um estudante avançado uruguaio de {degree} na Universidade da República. Tenho sido estudante por 5 anos e tenho mais de {credits} e mais de {subjects} aprovadas. Atualmente trabalho como Desenvolvedor Full Stack na ScoutUs College, uma posição remota para os Estados Unidos.",
     "journeyTitle": "Minha Jornada"
   },
   "timeline": {
@@ -55,14 +55,14 @@
     },
     "workStarted": {
       "title": "Desenvolvedor Full Stack",
-      "subtitle": "Sloane Infotech - Remoto (EUA)",
+      "subtitle": "ScoutUs College - Remoto (EUA)",
       "description": "Comecei a trabalhar como Desenvolvedor Full Stack em uma posição remota para os Estados Unidos"
     }
   },
   "flipCard": {
     "workExperience": {
       "title": "Experiência Profissional",
-      "content": "Atualmente trabalho como Desenvolvedor Full Stack na Sloane Infotech desde fevereiro de 2024. Posição remota para os Estados Unidos."
+      "content": "Atualmente trabalho como Desenvolvedor Full Stack na ScoutUs College desde fevereiro de 2024. Posição remota para os Estados Unidos."
     },
     "engineeringDegree": {
       "title": "Título de Engenharia",
